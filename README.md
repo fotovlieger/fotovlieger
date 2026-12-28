@@ -1,7 +1,8 @@
 Hi, I’m @fotovlieger
 - 👀 I’m interested in 
 - Software development (mainly C++ and Lua) 
-- kite aerial photography
+- Kite aerial photography
+- Drumming
 
 
 <!---
